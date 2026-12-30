@@ -1,6 +1,6 @@
 # deployed
 
-Personal blog at [blog.nischalnikit.xyz](https://blog.nischalnikit.xyz) — built with Next.js 15, using Sanity as the CMS.
+Personal blog at [blog.nischal.tech](https://blog.nischal.tech) — built with Next.js 15, using Sanity as the CMS.
 
 ## Stack
 
