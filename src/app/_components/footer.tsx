@@ -48,7 +48,7 @@ const Footer = () => {
             </Link>
 
             <Link
-              href='https://www.nischalnikit.xyz/'
+              href='https://nischal.tech/'
               target='_blank'
               rel='noopener noreferrer'
               className='inline-flex items-center gap-2 hover:text-sky-600'
